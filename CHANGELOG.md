@@ -1,3 +1,7 @@
+## Unreleased
+
+- Support CSV.jl 1.3 when reading orbit data.
+
 ## v1.0.2 - 2025-02-26
 
 - Fix parsing bug that was causing runtime errors.
