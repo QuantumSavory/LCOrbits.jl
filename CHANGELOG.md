@@ -1,4 +1,4 @@
-## Unreleased
+## v1.0.3 - 2026-12-29
 
 - Support CSV.jl 1.3 when reading orbit data.
 

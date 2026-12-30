@@ -1,7 +1,7 @@
 name = "LCOrbits"
 uuid = "d9401462-0832-4dc7-b246-e799faa72617"
 authors = ["Stefan Krastanov", "QuantumSavory contributors"]
-version = "1.0.2"
+version = "1.0.3"
 
 [workspace]
 projects = ["test", "test/projects/jet"]
