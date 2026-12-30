@@ -72,7 +72,7 @@ function get_raw_df_larsed(n)
         falsestrings=["no"],
         missingstring=nothing,
         ignorerepeated=true,
-        types=Dict(:_schmidt=>CSV.String15)
+        types=Dict(:_schmidt=>String)
     )
 end
 
