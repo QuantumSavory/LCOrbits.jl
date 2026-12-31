@@ -1,0 +1,46 @@
+{
+  "cli_version": "0.14.1",
+  "checkpoint_id": "01MB4XHJ3QR9SP1QQH70KVBW1Z",
+  "session_id": "01a2c98b-5c31-7742-9de3-d7f7bc9d937f",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-31T02:05:57.538397794Z",
+  "branch": "Krastanov/codex/lcorbits-bench-01a2c98b",
+  "checkpoints_count": 1,
+  "files_touched": [
+    ".github/workflows/benchmark.yml",
+    "benchmark/Project.toml",
+    "benchmark/benchmarks.jl"
+  ],
+  "agent": "Codex",
+  "model": "gpt-6.3-astra",
+  "turn_id": "0f2b001b0159",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 2759,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 228565,
+    "output_tokens": 1026,
+    "api_call_count": 4
+  },
+  "session_token_usage": {
+    "input_tokens": 58819,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 886836,
+    "output_tokens": 4345,
+    "api_call_count": 23
+  },
+  "redaction": {
+    "replacements": 9,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 9,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}

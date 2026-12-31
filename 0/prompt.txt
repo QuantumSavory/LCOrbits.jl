@@ -1,0 +1,9 @@
+QuantumSavory/LCOrbits.jl — AirspeedVelocity cannot find benchmark/benchmarks.jl on PRs. Add it and a small benchmark/Project.toml, matching the BenchmarkGroup pattern in QuantumSavory/LDPCDecoders.jl. Time lcorbits_summary(5) from test/test_orbits.jl after loading the data artifacts. Keep setup outside the timed operation. Check that the workflow reports a timing on a clean checkout.
+
+Recheck CI first. Follow AGENTS.md and use your own worktree. Store the transcript in Entire using approved hooks. Keep secrets out.
+
+https://github.com/QuantumSavory/LCOrbits.jl/actions/runs/52678507891
+
+This is one of several parallel CI tasks. Use a unique worktree for edits and check for existing fixes or PRs. Keep local Julia precompilation and test concurrency low, preferably one precompile task and two threads per process. Stagger heavy runs if the host is busy.
+
+Resume your original CI 13 task in this same thread. The user authorized CLI Full Access to continue it after the paused desktop turn. Preserve the original scope, instructions and any later user guidance. Check existing results, worktrees, commits and PRs before acting so nothing runs twice. If already complete, report the result and stop. Follow the workspace AGENTS.md, use only your own worktree for changes, use the approved Entire hooks and keep secrets out of transcripts. Many threads share the machine. Limit local parallelism. For memory-intensive Julia tests or precompilation use flock /tmp/qsavory-ci-resume.VVU13B/julia-2.lock before the command to share the three execution slots. Give a concise final result and any relevant PR link.
